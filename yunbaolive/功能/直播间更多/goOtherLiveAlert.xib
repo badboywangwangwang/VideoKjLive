@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="goOtherLiveAlert">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Aqe-De-nwG">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="zn_indexLaba" translatesAutoresizingMaskIntoConstraints="NO" id="4eW-Xd-XhO">
+                            <rect key="frame" x="10" y="0.0" width="35" height="40"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="35" id="Gks-5r-7TJ"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kKo-wk-E7s">
+                            <rect key="frame" x="49" y="0.0" width="301" height="40"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nIO-P7-mfm">
+                            <rect key="frame" x="354" y="0.0" width="60" height="40"/>
+                            <color key="backgroundColor" red="0.95089703800000003" green="0.3460049033" blue="0.14080423119999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="60" id="uZw-OF-Fg1"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                            <state key="normal" title="前去围观">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oEs-gW-FNy">
+                            <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+                            <connections>
+                                <action selector="btnClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="1Qp-xd-v79"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="opaqueSeparatorColor" red="0.77647058820000003" green="0.77647058820000003" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="nIO-P7-mfm" secondAttribute="trailing" id="3eu-TA-vgP"/>
+                        <constraint firstItem="kKo-wk-E7s" firstAttribute="top" secondItem="Aqe-De-nwG" secondAttribute="top" id="4Z5-cf-7FV"/>
+                        <constraint firstAttribute="bottom" secondItem="kKo-wk-E7s" secondAttribute="bottom" id="80B-f3-wRA"/>
+                        <constraint firstAttribute="trailing" secondItem="oEs-gW-FNy" secondAttribute="trailing" id="Ggi-cJ-him"/>
+                        <constraint firstAttribute="bottom" secondItem="nIO-P7-mfm" secondAttribute="bottom" id="J6U-hK-aGa"/>
+                        <constraint firstAttribute="bottom" secondItem="4eW-Xd-XhO" secondAttribute="bottom" id="LCC-Zz-n6q"/>
+                        <constraint firstItem="oEs-gW-FNy" firstAttribute="leading" secondItem="Aqe-De-nwG" secondAttribute="leading" id="Mfe-pQ-bE0"/>
+                        <constraint firstItem="oEs-gW-FNy" firstAttribute="top" secondItem="Aqe-De-nwG" secondAttribute="top" id="RCb-R6-KDz"/>
+                        <constraint firstItem="4eW-Xd-XhO" firstAttribute="leading" secondItem="Aqe-De-nwG" secondAttribute="leading" constant="10" id="eMQ-pR-wG3"/>
+                        <constraint firstItem="4eW-Xd-XhO" firstAttribute="top" secondItem="Aqe-De-nwG" secondAttribute="top" id="nTF-GS-oMi"/>
+                        <constraint firstItem="nIO-P7-mfm" firstAttribute="top" secondItem="Aqe-De-nwG" secondAttribute="top" id="v26-3G-GLP"/>
+                        <constraint firstItem="kKo-wk-E7s" firstAttribute="leading" secondItem="4eW-Xd-XhO" secondAttribute="trailing" constant="4" id="vMW-0e-RRj"/>
+                        <constraint firstItem="nIO-P7-mfm" firstAttribute="leading" secondItem="kKo-wk-E7s" secondAttribute="trailing" constant="4" id="x5A-Uj-FMd"/>
+                        <constraint firstAttribute="bottom" secondItem="oEs-gW-FNy" secondAttribute="bottom" id="zZI-Et-F1b"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <constraints>
+                <constraint firstItem="Aqe-De-nwG" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="CZa-uo-beG"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Aqe-De-nwG" secondAttribute="trailing" id="a9b-TC-T2Y"/>
+                <constraint firstItem="Aqe-De-nwG" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" id="jyI-0c-JUM"/>
+                <constraint firstItem="Aqe-De-nwG" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="mJO-I4-GSd"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="bjView" destination="Aqe-De-nwG" id="8Cz-tX-zyF"/>
+                <outlet property="gobtn" destination="nIO-P7-mfm" id="09b-4Y-NvJ"/>
+                <outlet property="infolab" destination="kKo-wk-E7s" id="nNm-Ps-a4r"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="114.94565217391305"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="zn_indexLaba" width="24" height="24"/>
+    </resources>
+</document>

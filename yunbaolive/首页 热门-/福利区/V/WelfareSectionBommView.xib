@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="WelfareSectionBommView">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="50"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="top" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Un2-sA-tMD">
+                    <rect key="frame" x="30" y="5" width="354" height="40"/>
+                    <state key="normal" title=" 换一换" image="换一换">
+                        <color key="titleColor" red="0.35887539499999999" green="0.36242861679999999" blue="0.36242861679999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                </button>
+            </subviews>
+            <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+            <constraints>
+                <constraint firstItem="Un2-sA-tMD" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" constant="5" id="F0c-Tc-l4O"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Un2-sA-tMD" secondAttribute="trailing" constant="30" id="LMS-Nx-Fgi"/>
+                <constraint firstItem="Un2-sA-tMD" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="30" id="d8c-wM-Xuk"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="Un2-sA-tMD" secondAttribute="bottom" constant="5" id="iVF-na-4Ac"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="button" destination="Un2-sA-tMD" id="jCf-Nd-AUR"/>
+            </connections>
+            <point key="canvasLocation" x="139" y="110"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="换一换" width="30" height="30"/>
+    </resources>
+</document>

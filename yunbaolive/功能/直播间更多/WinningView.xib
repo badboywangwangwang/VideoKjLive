@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="WinningView">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mYP-Gx-gjD">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="恭喜您在游戏中奖99元" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L1I-1v-wkx">
+                            <rect key="frame" x="32.666666666666657" y="0.0" width="381.33333333333337" height="40"/>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="winning红包" translatesAutoresizingMaskIntoConstraints="NO" id="jBK-bd-U9D">
+                            <rect key="frame" x="-0.66666666666666607" y="0.0" width="25.333333333333329" height="40"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="25" id="t38-wc-63i"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" red="0.99876445530000002" green="0.2714589536" blue="0.3884650469" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="jBK-bd-U9D" secondAttribute="bottom" id="MOk-kK-0p9"/>
+                        <constraint firstItem="L1I-1v-wkx" firstAttribute="leading" secondItem="jBK-bd-U9D" secondAttribute="trailing" constant="8" id="Pd2-jZ-7VN"/>
+                        <constraint firstItem="L1I-1v-wkx" firstAttribute="top" secondItem="mYP-Gx-gjD" secondAttribute="top" id="SgO-Zc-OiL"/>
+                        <constraint firstAttribute="trailing" secondItem="L1I-1v-wkx" secondAttribute="trailing" id="cJd-HC-hRu"/>
+                        <constraint firstAttribute="bottom" secondItem="L1I-1v-wkx" secondAttribute="bottom" id="gbA-87-37q"/>
+                        <constraint firstItem="jBK-bd-U9D" firstAttribute="top" secondItem="mYP-Gx-gjD" secondAttribute="top" id="hCZ-iF-PY0"/>
+                        <constraint firstItem="jBK-bd-U9D" firstAttribute="leading" secondItem="mYP-Gx-gjD" secondAttribute="leading" constant="-0.5" id="nJw-BB-Ic3"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <constraints>
+                <constraint firstItem="mYP-Gx-gjD" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="HL4-s0-R5n"/>
+                <constraint firstItem="mYP-Gx-gjD" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="Jos-AI-dmD"/>
+                <constraint firstItem="mYP-Gx-gjD" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" id="rF3-qZ-cQH"/>
+                <constraint firstItem="mYP-Gx-gjD" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="ucC-bg-G7f"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="lab" destination="L1I-1v-wkx" id="nb1-QT-tK3"/>
+            </connections>
+            <point key="canvasLocation" x="213.04347826086959" y="65.217391304347828"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="winning红包" width="172" height="200"/>
+    </resources>
+</document>

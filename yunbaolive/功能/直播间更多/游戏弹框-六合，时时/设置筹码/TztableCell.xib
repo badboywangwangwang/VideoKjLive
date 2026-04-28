@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="TztableCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zbL-We-pIk">
+                        <rect key="frame" x="20" y="8" width="253" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="Oe4-yr-eeA"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" systemColor="systemPinkColor" red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EEp-lB-oSV">
+                        <rect key="frame" x="16" y="48" width="83" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="nwb-Zs-ZgR"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <color key="textColor" cocoaTouchSystemColor="scrollViewTexturedBackgroundColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LYp-lS-epE">
+                        <rect key="frame" x="99" y="48" width="83" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="DLq-CT-kfR"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <color key="textColor" cocoaTouchSystemColor="scrollViewTexturedBackgroundColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wml-oz-mgi">
+                        <rect key="frame" x="182" y="48" width="83" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="Jvr-Bi-QpR"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <color key="textColor" systemColor="systemPinkColor" red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="V9B-YE-ABg">
+                        <rect key="frame" x="269" y="8" width="35" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="35" id="BCT-Xz-yRX"/>
+                            <constraint firstAttribute="height" constant="35" id="H0k-zL-dWD"/>
+                        </constraints>
+                        <state key="normal" image="delete.png"/>
+                        <connections>
+                            <action selector="delBtn:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Umx-rH-34h"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="LYp-lS-epE" firstAttribute="leading" secondItem="EEp-lB-oSV" secondAttribute="trailing" id="64W-pR-2Hq"/>
+                    <constraint firstItem="zbL-We-pIk" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="D5B-nR-AZp"/>
+                    <constraint firstItem="LYp-lS-epE" firstAttribute="height" secondItem="EEp-lB-oSV" secondAttribute="height" id="DDq-Rd-R9b"/>
+                    <constraint firstItem="Wml-oz-mgi" firstAttribute="width" secondItem="LYp-lS-epE" secondAttribute="width" id="EeU-yf-61r"/>
+                    <constraint firstAttribute="bottom" secondItem="Wml-oz-mgi" secondAttribute="bottom" constant="11" id="FJm-UP-vO9"/>
+                    <constraint firstAttribute="trailing" secondItem="Wml-oz-mgi" secondAttribute="trailing" constant="55" id="G99-GG-Cum"/>
+                    <constraint firstItem="LYp-lS-epE" firstAttribute="leading" secondItem="EEp-lB-oSV" secondAttribute="trailing" id="Nyk-ET-hC1"/>
+                    <constraint firstItem="EEp-lB-oSV" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="16" id="SN4-Yb-hm7"/>
+                    <constraint firstItem="EEp-lB-oSV" firstAttribute="width" secondItem="LYp-lS-epE" secondAttribute="width" id="VKE-gM-Tw5"/>
+                    <constraint firstItem="V9B-YE-ABg" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="crv-vr-ss3"/>
+                    <constraint firstItem="zbL-We-pIk" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="hXe-tL-AXS"/>
+                    <constraint firstAttribute="bottom" secondItem="LYp-lS-epE" secondAttribute="bottom" constant="11" id="kMT-K8-r0d"/>
+                    <constraint firstAttribute="bottom" secondItem="EEp-lB-oSV" secondAttribute="bottom" constant="11" id="oFc-AE-geP"/>
+                    <constraint firstAttribute="trailing" secondItem="zbL-We-pIk" secondAttribute="trailing" constant="47" id="oZW-CG-bUe"/>
+                    <constraint firstItem="Wml-oz-mgi" firstAttribute="leading" secondItem="LYp-lS-epE" secondAttribute="trailing" id="pCL-Yz-7Ld"/>
+                    <constraint firstAttribute="trailing" secondItem="V9B-YE-ABg" secondAttribute="trailing" constant="16" id="yab-Tq-vLE"/>
+                    <constraint firstItem="Wml-oz-mgi" firstAttribute="leading" secondItem="LYp-lS-epE" secondAttribute="trailing" id="yjM-wG-kE8"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="beishuLab" destination="LYp-lS-epE" id="Ljo-Cn-m1V"/>
+                <outlet property="infoLab" destination="zbL-We-pIk" id="mnU-5l-uxf"/>
+                <outlet property="moneyLab" destination="Wml-oz-mgi" id="eER-Df-7KW"/>
+                <outlet property="titleLab" destination="EEp-lB-oSV" id="e9R-gY-TSZ"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="107.8125"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="delete.png" width="52.5" height="52.5"/>
+    </resources>
+</document>

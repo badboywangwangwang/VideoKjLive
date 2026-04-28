@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="GameResultsView">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="80"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.84999999999999998" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T6A-7R-xcI">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="25"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="一分六合彩 " lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8wt-Cb-IlE">
+                            <rect key="frame" x="12" y="7" width="70" height="11"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="70" id="r5l-OQ-cIL"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="9"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="center" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JpT-en-gwK">
+                            <rect key="frame" x="376" y="0.0" width="34" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="34" id="MGy-9p-WLG"/>
+                                <constraint firstAttribute="height" constant="25" id="Ugg-e7-aQU"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                            <state key="normal" image="开奖结果关闭"/>
+                            <connections>
+                                <action selector="closeBtnClick:" destination="iN0-l3-epB" eventType="touchUpInside" id="xND-g8-oEY"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2020202020202020期开奖" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jqF-Tz-9Nv">
+                            <rect key="frame" x="92" y="6" width="281" height="14"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="14" id="svt-Wz-oPd"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="9"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" cocoaTouchSystemColor="darkTextColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="25" id="0JH-rr-9Vf"/>
+                        <constraint firstItem="jqF-Tz-9Nv" firstAttribute="leading" secondItem="8wt-Cb-IlE" secondAttribute="trailing" constant="10" id="1L4-79-95F"/>
+                        <constraint firstItem="8wt-Cb-IlE" firstAttribute="leading" secondItem="T6A-7R-xcI" secondAttribute="leading" constant="12" id="29W-Hq-WdI"/>
+                        <constraint firstItem="8wt-Cb-IlE" firstAttribute="top" secondItem="T6A-7R-xcI" secondAttribute="top" constant="7" id="4oB-jF-czH"/>
+                        <constraint firstItem="JpT-en-gwK" firstAttribute="top" secondItem="T6A-7R-xcI" secondAttribute="top" id="AAg-bp-T33"/>
+                        <constraint firstAttribute="trailing" secondItem="JpT-en-gwK" secondAttribute="trailing" constant="4" id="RBF-EV-8AJ"/>
+                        <constraint firstItem="JpT-en-gwK" firstAttribute="leading" secondItem="jqF-Tz-9Nv" secondAttribute="trailing" constant="3" id="cMw-UT-7EN"/>
+                        <constraint firstItem="jqF-Tz-9Nv" firstAttribute="top" secondItem="T6A-7R-xcI" secondAttribute="top" constant="6" id="naY-kk-8qH"/>
+                        <constraint firstItem="jqF-Tz-9Nv" firstAttribute="leading" secondItem="8wt-Cb-IlE" secondAttribute="trailing" constant="10" id="uA2-aO-4cr"/>
+                    </constraints>
+                </view>
+                <view alpha="0.80000000000000004" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="71s-KW-eg7">
+                    <rect key="frame" x="0.0" y="25" width="414" height="55"/>
+                    <color key="backgroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </view>
+            </subviews>
+            <constraints>
+                <constraint firstItem="71s-KW-eg7" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="28x-kB-9xM"/>
+                <constraint firstItem="71s-KW-eg7" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="Lvs-8Q-ohv"/>
+                <constraint firstItem="71s-KW-eg7" firstAttribute="top" secondItem="T6A-7R-xcI" secondAttribute="bottom" id="Shl-kW-hlk"/>
+                <constraint firstItem="T6A-7R-xcI" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" id="ZPO-Yg-mgO"/>
+                <constraint firstItem="71s-KW-eg7" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="aDd-cj-9ar"/>
+                <constraint firstItem="T6A-7R-xcI" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="fjk-ei-2v9"/>
+                <constraint firstItem="T6A-7R-xcI" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="jAg-At-HBp"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="TitleLab" destination="8wt-Cb-IlE" id="c6R-YS-evM"/>
+                <outlet property="infoView" destination="71s-KW-eg7" id="y8X-vC-gYR"/>
+                <outlet property="infolab" destination="jqF-Tz-9Nv" id="KFj-pq-pd6"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="113.31521739130436"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="开奖结果关闭" width="15" height="15"/>
+    </resources>
+</document>

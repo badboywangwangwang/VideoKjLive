@@ -1,0 +1,355 @@
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+#ifdef __OBJC__
+
+#import "MBProgressHUD.h"
+#import "MBProgressHUD+MJ.h"
+#import "liveCity.h"
+#import "cityDefault.h"
+#import "AFNetworking.h"
+#import <YYWebImage.h>
+#import "UIImageView+WebCache.h"
+#import "UIImage+AFNetworking.h"
+#import "UIButton+WebCache.h"
+#import "SBJson.h"
+#import "AFHTTPSessionManager.h"
+#import "Config.h"
+#import "common.h"
+#import "Masonry.h"
+#import "liveCommon.h"
+#import "UIView+Additions.h"
+#import "MXBADelegate.h"
+#import "UIView+ITTAdditions.h"
+#import "UIView+WPFExtension.h"
+#import <JMessage/JMessage.h>
+#import <JPUSHService.h>
+#import "YBNavi.h"
+#import "YBToolClass.h"
+#import <MJRefresh/MJRefresh.h>
+#import "YBNoWordView.h"
+#import "PublicView.h"
+#import "YBNetworking.h"
+#import "PublicObj.h"
+#import "YBNavi.h"
+#import "MyTextView.h"
+#import <SDWebImage/UIImage+GIF.h>
+#import <SDWebImage/SDWebImageManager.h>
+#import "RookieTools.h"
+#import "YBWebViewController.h"
+#import "gameState.h"
+#import "reportView.h"
+#import "NewShareView.h"
+#import "EasyShowView.h"
+#import "LEEAlert.h"
+#import "UIView+SCPGradient.h"
+#import "UIView+SDAutoLayout.h"
+#import "UIScrollView+EmptyDataSet.h"
+//todo --- tillusory start ---拓幻美颜
+#import "TiSDKInterface.h" // TiSDK接口头文件
+#import "TiUIManager.h" // TiSDK开源UI接口文件
+//todo --- tillusory end ---
+#import "JSprevent.h"
+#import "JSwarningView.h"
+#import "NSString+DjlTime.h"//倒计时
+#import "DJSTime.h"
+#import "select_Chip.h"
+#import "NSString+MD5Str.h"
+#import "GBPopMenuButtonView.h"
+#import "UIButton+Extension.h"
+#import "XLSingleClickButton.h"
+#import "SocketRocketUtility.h"
+#import "WinningView.h"
+#import "goOtherLiveAlert.h"
+#import "PlayTJAlert.h"
+#endif
+
+//域名
+//#define purl @"http://livenewtest2.yunbaozb.com/appapi/"
+//#define h5url @"http://livenewtest2.yunbaozb.com"
+//http://zb.brdfqs.cn
+
+#define purl @"http://duoshougou.cf/appapi/"//直播
+#define h5url @"http://180.215.216.26:8787/"//游戏
+#define WebUrl @"http://duoshougou.cf"//网页
+//#define PropUrl @"https://data.facegl.com/appapi/gift/index?"
+//#define purl @"http://zb.brdfqs.cn/appapi/"
+//#define h5url @"http://zb.brdfqs.cn"
+#define PropUrl @"http://duoshougou.cf/appapi/gift/index?"
+
+#define FuliUrl @"http://duoshougou.cf/appapi/"
+
+//#define purl @"http://dspdemo.yunbaozb.com/api/public/"
+
+
+#define YZMsg(key) [[RookieTools shareInstance] getStringForKey:key withTable:@"InfoPlist"]
+#define CurrentLanguage @"will_show_language"
+#define getImagename(a) [NSString stringWithFormat:@"%@_%@",a,[Config canshu]]
+#define lagType [[NSUserDefaults standardUserDefaults] objectForKey:@"will_show_language"]
+#define ZH_CN @"zh-Hans"
+
+#define MTGetImage(imageName) [UIImage imageNamed:[NSString stringWithFormat:@"%@",imageName]]
+//美颜切换参数 0:萌颜 1:腾讯的
+//#define isTXfiter 1
+
+//腾讯收费版SDK licence、key
+//#define LicenceURL @"http://license.vod2.myqcloud.com/license/v1/db5bcde78720905f5122244071603293/TXUgcSDK.licence"
+//#define LicenceKey @"e852ac1b531626337ca5d79d208ed725"
+
+//临时免费版本
+#define LicenceURL @"http://license.vod2.myqcloud.com/license/v1/27d0c6b994ad1c96c9ae096711ff8c8c/TXUgcSDK.licence"
+#define LicenceKey @"6d0dc094a9bcbaab8e3b5470fac9aef2"
+
+#define TXPushLicenceURL @"http://license.vod2.myqcloud.com/license/v1/27d0c6b994ad1c96c9ae096711ff8c8c/TXLiveSDK.licence"
+#define TXPushLicenceKey @"6d0dc094a9bcbaab8e3b5470fac9aef2"
+
+//yunbaoFengbao
+//#define TXPushLicenceURL @"http://license.vod2.myqcloud.com/license/v1/37f77dddceaa18d5c20f779f9a71ddb2/TXLiveSDK.licence"
+//#define TXPushLicenceKey @"80521620e8e53305b97b4a6964fc3688"
+
+
+//#define LicenceURL @"http://license.vod2.myqcloud.com/license/v1/73fdae5999e5e7e9d0b8d6f89c46393b/TXUgcSDK.licence"
+//#define LicenceKey @"cf01973c38449affb32dbf0302401c90"
+
+//短视频录制时长控制
+#define MAX_RECORD_TIME             15
+#define MIN_RECORD_TIME             5
+
+#pragma mark 三方接入信息 注意 在info 中也要配置 QQ要配置两个（tencent+QQAppId || QQ+QQAppId的16进制 ）
+
+#define isProduction YES
+//QQ
+#define QQAppKey @"075999fa87f515a99ba1417166e73b80"
+#define QQAppId @"101551222"
+//wechat
+#define WechatAppId @"wxd7798aec53caae38"
+#define WechatAppSecret @"e5a7fd9cda73cf05cf3f6dbb92894943"
+#define WechatUniversalLink @"https://livenew.yunbaozb.com/"
+#define WechatUsername @"gh_e0130aea3153"
+//facebook
+#define FacebookApiKey @"685742891599488"
+#define FacebookAppSecret @"64fa770a8992d8ce053421eac31e6180"
+//twitter
+#define TwitterKey @"tBacWAJAb1VlAS0ZN15vy8RQC"
+#define TwitterSecret @"IfmvJVw5cZtogIIGNnJ0r93FD6RR41lRk7dh8mTN4Br70GRnDo"
+#define TwitterRedirectUri @"https://livenew.yunbaozhibo.com"
+//极光
+//#define JMessageAppKey @"bead65f9f2a916c2c48b9f98"
+#define JMessageAppKey @"cc778e8c597ad06903357d62"
+//#define JmessageName @""
+#define JmessageName @""
+//Bugly
+#define BuglyId @"f5027917ee"
+//腾讯地图key
+#define TencentKey @"CPUBZ-B2LAF-FMLJB-NSIIA-EEE5Z-CBFJG"
+
+//百度语音识别 "请在官网新建应用，配置包名，并在此填写应用的 api key, secret key, appid(即appcode)"
+#define ASR_API_KEY @"w62crI2KslXRnVGb93CIr9l9"
+#define ASR_SECRET_KEY @"47G2imPqTyG1U1FPc1pKu3rLxnuooEQZ"
+#define ASR_APP_ID @"11807033"
+
+//友盟
+#define youmengKey @"5bff3f73f1f5563629000840"
+#define youmengChannel @""
+
+//适配iphoneX
+#define iPhoneX (_window_width== 375.f && _window_height == 812.f)||(_window_width== 414.f && _window_height == 896.f)
+#define ShowDiff (iPhoneX ? 34: 0)
+#define statusbarHeight ([[UIApplication sharedApplication] statusBarFrame].size.height-20)
+
+//app主色调s
+#define normalColors [UIColor colorWithRed:255/255.0 green:97/255.0 blue:49/255.0 alpha:1]
+#define oldNormalColors [UIColor colorWithRed:255/255.0 green:221/255.0 blue:0/255.0 alpha:1]
+#define Line_Cor [UIColor colorWithRed:230/255.0 green:230/255.0 blue:230/255.0 alpha:1]
+#define RGBA(r, g, b, a)    [UIColor colorWithRed:(r)/255.0f green:(g)/255.0f blue:(b)/255.0f alpha:a]
+// 随机色
+#define YBRandomColor [UIColor colorWithRed:arc4random_uniform(256) / 255.0 green:arc4random_uniform(256) / 255.0 blue:arc4random_uniform(256) / 255.0 alpha:1.0]
+
+//各种字体颜色
+#define color32 RGB_COLOR(@"#323232",1)
+#define color64 RGB_COLOR(@"#646464",1)
+#define colorCC RGB_COLOR(@"#cccccc",1)
+#define color96 RGB_COLOR(@"#969696",1)
+#define color99 RGB_COLOR(@"#999999",1)
+#define colorf0 RGB_COLOR(@"#f0f0f0",1)
+
+//顶部导航栏背景色
+#define navigationBGColor [UIColor whiteColor]
+//顶部导航栏字体颜色
+#define navtionTitleColor [UIColor blackColor]
+//顶部导航栏字体字号
+#define navtionTitleFont [UIFont boldSystemFontOfSize:16]
+
+#define gameWait 8 //游戏等待时间
+
+//直播间聊天区域宽度
+#define tableWidth  _window_width*0.75 - 15
+
+#define minstr(a)    [NSString stringWithFormat:@"%@",a]
+#define YBValue(dic,key) [NSString stringWithFormat:@"%@",[dic valueForKey:key]]
+
+// 随机色
+#define WPFRandomColor [UIColor colorWithRed:arc4random_uniform(256) / 255.0 green:arc4random_uniform(256) / 255.0 blue:arc4random_uniform(256) / 255.0 alpha:1.0]
+
+#ifndef __OPTIMIZE__
+# define NSLog(...) NSLog(__VA_ARGS__)
+#else
+# define NSLog(...)
+#endif
+//RGB(246, 246, 246)
+#define IPHONE_X \
+({BOOL isPhoneX = NO;\
+if (@available(iOS 11.0, *)) {\
+isPhoneX = [[UIApplication sharedApplication] delegate].window.safeAreaInsets.bottom > 0.0;\
+}\
+(isPhoneX);})
+
+
+#define fontThin(sizeThin) [UIFont fontWithName:@"HelveticaNeue-Thin" size:(sizeThin)]
+#define fontMT(sizeThin)   [UIFont fontWithName:@"Arial-ItalicMT" size:(sizeThin)]
+
+#define MAGIN_W ([UIScreen mainScreen].bounds.size.width / 3)
+
+//pageviewcontroller宽度
+#define _pageBarWidth  _window_width *0.7
+#define  _window_width  [UIScreen mainScreen].bounds.size.width
+#define _window_height [UIScreen mainScreen].bounds.size.height
+//#define backColor [UIColor colorWithRed:65/255.0 green:212/255.0 blue:131/255.0 alpha:1]
+//255 211 80
+#define UIColorFromRGB(rgbValue) [UIColor colorWithRed:((float)((rgbValue & 0xFF0000) >> 16))/255.0 \
+green:((float)((rgbValue & 0xFF00) >> 8))/255.0 \
+blue:((float)(rgbValue & 0xFF))/255.0 \
+alpha:1.0]
+#define FNOT [UIFont systemFontOfSize:16];
+#define leftW 35  //直播间左上角头像
+#define ios8 [[UIDevice currentDevice].systemVersion floatValue] <9
+#define IS_IPAD (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPad)
+#define IS_IPHONE (UI_USER_INTERFACE_IDIOM() == UIUserInterfaceIdiomPhone)
+#define IS_RETINA ([[UIScreen mainScreen] scale] >= 2.0)
+#define SCREEN_WIDTH ([[UIScreen mainScreen] bounds].size.width)
+#define SCREEN_HEIGHT ([[UIScreen mainScreen] bounds].size.height)
+#define SCREEN_MAX_LENGTH (MAX(SCREEN_WIDTH, SCREEN_HEIGHT))
+#define SCREEN_MIN_LENGTH (MIN(SCREEN_WIDTH, SCREEN_HEIGHT))
+#define IS_IPHONE_4_OR_LESS (IS_IPHONE && SCREEN_MAX_LENGTH < 568.0)
+#define IS_IPHONE_5 (IS_IPHONE && SCREEN_MAX_LENGTH == 568.0)
+#define IS_IPHONE_6 (IS_IPHONE && SCREEN_MAX_LENGTH == 667.0)
+#define IS_IPHONE_6P (IS_IPHONE && SCREEN_MAX_LENGTH == 736.0)
+//首页高亮
+#define RGB(r,g,b)          [UIColor colorWithRed:(r)/255.f \
+green:(g)/255.f \
+blue:(b)/255.f \
+alpha:1.f]
+#endif
+#define RGB_COLOR(_STR_,a) ([UIColor colorWithRed:[[NSString stringWithFormat:@"%lu", strtoul([[_STR_ substringWithRange:NSMakeRange(1, 2)] UTF8String], 0, 16)] intValue] / 255.0 green:[[NSString stringWithFormat:@"%lu", strtoul([[_STR_ substringWithRange:NSMakeRange(3, 2)] UTF8String], 0, 16)] intValue] / 255.0 blue:[[NSString stringWithFormat:@"%lu", strtoul([[_STR_ substringWithRange:NSMakeRange(5, 2)] UTF8String], 0, 16)] intValue] / 255.0 alpha:a])
+
+
+
+#define BRYColorWithHex(rgbValue) \
+[UIColor colorWithRed:((float)((rgbValue & 0xFF0000) >> 16)) / 255.0 \
+green:((float)((rgbValue & 0xFF00) >> 8)) / 255.0 \
+blue:((float)(rgbValue & 0xFF)) / 255.0 alpha:1.0]//十六进制颜色
+
+
+
+//颜色
+#define Pink_Cor normalColors
+#define Black_Cor RGB_COLOR(@"#f4f5f6",1)
+#define YBWeakSelf __weak typeof(self) weakSelf = self;
+#define CellRow_Cor Black_Cor
+#define SelCell_Col RGB_COLOR(@"#f4f5f6", 1)
+#define GrayText [UIColor colorWithRed:150/255.f green:150/255.f blue:150/255.f alpha:1.f]
+#define AtCol RGB_COLOR(@"#f2e50b", 1)
+
+#define GameRedColor RGB(235, 113, 111)
+#define GameGrenColor RGB(144, 175, 77)
+#define GameBlueColor RGB(87, 151, 220)
+#define GameGzColor RGB(233, 84, 94)
+//字体
+#define SYS_Font(a) [UIFont systemFontOfSize:(a)]
+
+//@规则
+#define kATRegular @"@[\\u4e00-\\u9fa5\\w\\-\\_]+ "
+//emoji规则
+#define emojiPattern @"\\[\\w+\\]"
+
+
+#define ImageBundlePath [[NSBundle mainBundle] pathForResource:@"MHSDK" ofType:@"bundle"]
+#define Bundle [NSBundle bundleWithPath:ImageBundlePath]
+#define BundleImg(Name) [UIImage imageNamed:Name inBundle:Bundle compatibleWithTraitCollection:nil];
+#define kBeautyAuthKey @"kBeautyAuthKey"
+
+#define kHighLevelSticker @"kHighLevelSticker"
+
+#define kBeautyVersion @"kBeautyVersion"
+
+#define HAVESTICKER    @"haveSticker"
+#define STICKERKEY     @"stickerKey"
+#define STICKERCANUSE  @"stickerCanUse"
+#define STICKERNOTUSE  @"stickerNotUse"
+#define VOICEPAUSE     @"voicePause"
+
+
+
+
+
+// 自定义Log
+#if DEBUG
+#define DLog(FORMAT, ...) fprintf(stderr,"[%s:%d行] %s\n",[[[NSString stringWithUTF8String:__FILE__] lastPathComponent] UTF8String], __LINE__, [[NSString stringWithFormat:FORMAT, ##__VA_ARGS__] UTF8String]);
+#else
+
+#define DLog(FORMAT, ...) nil
+
+#endif
+
+#define NSLogFunc NSLog(@"%s",__func__)
+
+// 自定义颜色
+// 随机色
+#define QKRandom(r, g, b, a) [UIColor colorWithRed:(r)/255.0 green:(g)/255.0 blue:(b)/255.0 alpha:(a)/255.0]
+#define QKRandomColor QKRandom(arc4random_uniform(256), arc4random_uniform(256), arc4random_uniform(256), arc4random_uniform(256))
+
+// 宽高
+#define QKScreenW  [UIScreen mainScreen].bounds.size.width
+#define QKScreenH  [UIScreen mainScreen].bounds.size.height
+// 适配以iPhone6为基准(UI妹纸给你的设计图是iPhone6的),
+// 当然你也可以改,但是出图是按照7P(6P)的图片出的,因为大图压缩还是清晰的,小图拉伸就不清晰了,所以只出一套最大的图片即可
+#define QKiPhone6W 375.0
+#define QKiPhone6H 667.0
+// 计算比例
+// 适配x比例
+#define QKScaleX (QKScreenW / QKiPhone6W)
+// 适配y比例
+#define QKScaleY (QKScreenH / QKiPhone6H)
+// 适配X坐标
+#define QKLineX(l) (l * QKScaleX)
+// 适配Y坐标
+#define QKLineY(l) (l * QKScaleY)
+// X系列屏幕适配
+#define IS_IPHONE_X_XS ((QKScreenH == 812.0f) ? YES : NO)
+#define IS_IPHONE_XR_XMAX ((QKScreenH == 896.0f) ? YES : NO)
+// 是否是X系列
+#define IS_IPHONE_X_X ((IS_IPHONE_X_XS || IS_IPHONE_XR_XMAX) ? YES : NO)
+//状态栏高度
+#define IS_IPHONE_SB_H (IS_IPHONE_X_X ? 44 : 20)
+//导航栏高度
+#define IS_IPHONE_NAV_H (IS_IPHONE_SB_H + 44)
+//标签栏高度
+#define IS_IPHONE_TAB_H (IS_IPHONE_X_X ? (49 + 34) : 49)
+
+#define kTabBarHeight (Screen_height >= 812 ? 83.0:49.0)                 //tabbar高度
+#define kHomeAreaHeight (Screen_height >= 812 ? 34.0:0)                  //iPhoneX home区域
+#define kNavBarToContentGap 15.0           //导航与内容间隔
+#define Screen_height   [[UIScreen mainScreen] bounds].size.height    //屏幕高度
+#define Screen_width    [[UIScreen mainScreen] bounds].size.width     //屏幕宽度
+#define kCommonLayoutScaleSizeWidthIndex Screen_width/375.0f/*获取屏幕尺寸布局宽度比例系数*/
+#define RealW(w) w * (Screen_width/375.0f)
+#define RealH(H) H * (Screen_height/667.0f)
+#define MyWindow [UIApplication sharedApplication].keyWindow
+
+#define SCPNullString(str) ([str isKindOfClass:[NSNull class]] || str == nil || [str isEqualToString:@"(null)"] || [str isEqualToString:@"<null>"] || [str isEqualToString:@"<NULL>"] || [str isEqualToString:@"(NULL)"] || [str isEqualToString:@"null"] || [str isEqualToString:@"NULL"]|| ([str length] < 1) ? (YES) : (NO))//字符串是否为空
+
+
+
+//....
+
+/* PrefixHeader_pch */
